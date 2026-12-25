@@ -4,6 +4,8 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import api, { getErrorMessage } from '../services/api.js';
 import { PROJECT_STATUS } from '../constants.js';
 import ProjectMembers from '../components/ProjectMembers.jsx';
+import ProjectTasks from '../components/ProjectTasks.jsx';
+import ProjectReports from '../components/ProjectReports.jsx';
 
 export default function ProjectDetail() {
   const { id } = useParams();
@@ -51,6 +53,8 @@ export default function ProjectDetail() {
         isAdmin={isAdmin}
         onChange={(members) => setProject({ ...project, members })}
       />
+      <ProjectTasks projectId={id} members={project.members} />
+      <ProjectReports projectId={id} />
     </>
   );
 }
