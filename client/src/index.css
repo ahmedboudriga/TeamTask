@@ -5,3 +5,9 @@ body { margin: 0; font-family: system-ui, sans-serif; background: #f5f6f8; color
 .navbar a { color: #cfd6e6; text-decoration: none; }
 .navbar a.active { color: #fff; font-weight: 600; border-bottom: 2px solid #fff; }
 .container { max-width: 960px; margin: 2rem auto; padding: 0 1rem; }
+.card { max-width: 360px; margin: 0 auto; display: flex; flex-direction: column; gap: .75rem; padding: 1.5rem; background: #fff; border-radius: 8px; box-shadow: 0 2px 8px rgb(0 0 0 / 8%); }
+input, button { font: inherit; padding: .6rem .8rem; border-radius: 6px; border: 1px solid #c9ced8; }
+button { cursor: pointer; background: #2f4a8a; color: #fff; border: none; }
+button:disabled { opacity: .6; }
+.error { color: #b3261e; margin: 0; }
+.success { color: #1b7a3d; margin: 0; }
