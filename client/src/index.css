@@ -11,3 +11,7 @@ button { cursor: pointer; background: #2f4a8a; color: #fff; border: none; }
 button:disabled { opacity: .6; }
 .error { color: #b3261e; margin: 0; }
 .success { color: #1b7a3d; margin: 0; }
+textarea, select { font: inherit; padding: .6rem .8rem; border-radius: 6px; border: 1px solid #c9ced8; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+.item { background: #fff; border-radius: 8px; padding: 1rem 1.5rem; margin-bottom: 1rem; box-shadow: 0 2px 8px rgb(0 0 0 / 8%); }
+.item li { margin-bottom: .5rem; }
