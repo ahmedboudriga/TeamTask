@@ -74,7 +74,7 @@ export default function ProjectTasks({ projectId, members }) {
         {tasks.map((task) => (
           <li key={task._id}>
             <strong>{task.title}</strong> · {PRIORITY[task.priority]} · {task.assignedTo?.name ?? 'Non assignée'}{' '}
-            {isAdmin || task.assignedTo?._id === user.id ? (
+            {isAdmin || String(task.assignedTo?._id) === String(user.id) ? (
               <StatusSelect value={task.status} onChange={(status) => run(api.put(`/tasks/${task._id}`, { status }))} />
             ) : (
               <em>{TASK_STATUS[task.status]}</em>

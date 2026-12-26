@@ -64,7 +64,7 @@ export default function ProjectReports({ projectId }) {
           <li key={report._id}>
             <strong>{report.title}</strong> · {report.progress} % · {report.author?.name}
             <p>{report.content}</p>
-            {(user.role === 'admin' || report.author?._id === user.id) && (
+            {(user.role === 'admin' || String(report.author?._id) === String(user.id)) && (
               <>
                 <button onClick={() => startEdit(report)}>Modifier</button>{' '}
                 <button onClick={() => remove(report._id)}>Supprimer</button>
